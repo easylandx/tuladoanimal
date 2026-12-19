@@ -1,35 +1,30 @@
 {
-  "id": "tuladoanimal",
-  "name": "Tu Lado Animal",
+  "name": "Tu Lado Animal – Tienda y Autolavado en Tres Cantos",
   "short_name": "Tu Lado Animal",
-  "description": "Alimentación, B.A.R.F, autolavado para perros, accesorios y más. Reserva y pide por WhatsApp.",
+  "description": "Tienda especializada para animales en Tres Cantos. Piensos premium, dieta B.A.R.F, accesorios y autolavado de perros.",
   "lang": "es",
-  "dir": "ltr",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "portrait-primary",
   "background_color": "#f9fff9",
   "theme_color": "#1a5c2a",
-  "categories": [
-    "shopping",
-    "lifestyle"
-  ],
+  "categories": ["shopping", "lifestyle"],
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-512.png",
+      "src": "/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "icon-maskable-512.png",
+      "src": "/icon-512-maskable.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
@@ -38,25 +33,17 @@
   "shortcuts": [
     {
       "name": "Reservar autolavado",
-      "url": "./#reservas",
-      "icons": [
-        {
-          "src": "icon-192.png",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ]
+      "short_name": "Autolavado",
+      "description": "Reserva cita para el autolavado de perros por WhatsApp",
+      "url": "/#reservas",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
     },
     {
-      "name": "Contacto",
-      "url": "./#contacto",
-      "icons": [
-        {
-          "src": "icon-192.png",
-          "sizes": "192x192",
-          "type": "image/png"
-        }
-      ]
+      "name": "Horario de apertura",
+      "short_name": "Horario",
+      "description": "Consulta nuestro horario en Tres Cantos",
+      "url": "/#horarios",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
     }
   ]
 }
