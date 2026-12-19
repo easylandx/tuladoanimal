@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tuladoanimal.netlify.app/sitemap.xml
